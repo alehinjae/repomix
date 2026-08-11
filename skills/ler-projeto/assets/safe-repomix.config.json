@@ -1,0 +1,38 @@
+{
+  "input": {
+    "maxFileSize": 10485760,
+    "processors": []
+  },
+  "output": {
+    "style": "xml",
+    "filePathStyle": "target-relative",
+    "parsableStyle": true,
+    "fileSummary": true,
+    "directoryStructure": true,
+    "files": true,
+    "showLineNumbers": true,
+    "truncateBase64": true,
+    "topFilesLength": 10,
+    "git": {
+      "sortByChanges": true,
+      "includeDiffs": false,
+      "includeLogs": false
+    }
+  },
+  "ignore": {
+    "useGitignore": true,
+    "useDotIgnore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      "**/repomix-output.*",
+      "**/.env*",
+      "**/*.pem",
+      "**/*.key",
+      "**/credentials*",
+      "**/secrets*"
+    ]
+  },
+  "security": {
+    "enableSecurityCheck": true
+  }
+}

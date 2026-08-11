@@ -1,0 +1,4 @@
+interface:
+  display_name: "Leitura profunda de projeto"
+  short_description: "Mapeia arquitetura com evidências verificáveis"
+  default_prompt: "Use $ler-projeto para explicar a arquitetura e os fluxos deste projeto com evidências."

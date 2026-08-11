@@ -1,0 +1,2 @@
+2026-08-10 23:18 [Codex] início — preparar fork local do Repomix e uma skill curta para leitura arquitetural verificável dos projetos em G:\Dev
+2026-08-10 23:30 [Codex] fim — fork `alehinjae/repomix` criado e clone local ligado a `origin`/`upstream`; skill `$ler-projeto` criada, instalada em `G:\Dev\.agents\skills`, compilada e validada em `sdf-vector-lab` com configuração segura, evidência graduada e separação entre fatos, inferências e lacunas
